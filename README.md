@@ -48,7 +48,7 @@ The SIFT-128 dataset (~500 MB) downloads automatically on first run. Scale (`N_B
 - Quantify graph connectivity fragmentation over the filter-passing subset
 - Compare against dedicated filtered-ANN methods (ACORN, Filtered-DiskANN)
 
-## 한국어 요약
+## 요약
 
 벡터 검색에서 널리 쓰이는 HNSW 인덱스는 메타데이터 필터 조건과 결합된 탐색에서 구조적 약점이 있다.
 필터를 먼저 적용하면(pre-filtering) 그래프 탐색 경로가 끊어지고, 검색 후 필터링하면(post-filtering)
