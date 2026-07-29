@@ -1,0 +1,4 @@
+hnswlib
+h5py
+numpy
+matplotlib
